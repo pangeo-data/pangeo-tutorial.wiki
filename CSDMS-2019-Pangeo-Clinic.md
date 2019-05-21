@@ -24,3 +24,6 @@ Earth scientists face serious challenges when working with large datasets. Pange
 - Dask: 30 minutes
 - Sample science applications: 30 minutes
 - Wrap up / questions: 10 minutes
+
+Afterwards:
+Please fill out [this](https://cuboulder.qualtrics.com/jfe/form/SV_1A2YTtDtiNX3Ez3) survey.
